@@ -9,7 +9,7 @@ const linkedInUrl = "https://www.linkedin.com/in/danila-barkar-6a4920362";
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 shadow-sm shadow-slate-950/5 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/80 shadow-sm shadow-slate-950/5 backdrop-blur-xl">
       <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-8 sm:py-4 lg:px-12">
         <a
           className="text-base font-semibold text-slate-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-600"
