@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://danila-barkar-ai-automation.vercel.app"),
   title: "Danila Barkar - AI Automation Developer",
   description:
     "I build AI automation systems, n8n workflows, Telegram bots and custom tools for agencies and small businesses.",
@@ -30,6 +31,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Danila Barkar" }],
   creator: "Danila Barkar",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     title: "Danila Barkar - AI Automation Developer",
     description:

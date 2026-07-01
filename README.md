@@ -28,6 +28,10 @@ npm run lint
 npm run build
 ```
 
+## Live Demo
+
+https://danila-barkar-ai-automation.vercel.app
+
 ## Links
 
 - LinkedIn: https://www.linkedin.com/in/danila-barkar-6a4920362
