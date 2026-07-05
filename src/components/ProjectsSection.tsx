@@ -11,7 +11,6 @@ type ProjectLink = {
 type Project = {
   title: string;
   description: string;
-  automates: string;
   stack: string[];
   value: string;
   links: ProjectLink[];
@@ -22,9 +21,7 @@ const projects: Project[] = [
   {
     title: "AI Lead Management & Qualification System",
     description:
-      "AI-powered lead management system that analyzes incoming leads, classifies priority and business category, creates AI summaries, and stores structured lead data in Supabase.",
-    automates:
-      "Lead triage, priority scoring, categorization, summaries, and structured storage.",
+      "AI-powered lead workflow that analyzes incoming leads, classifies priority and category, creates summaries, and stores structured lead data.",
     stack: [
       "Node.js",
       "n8n",
@@ -34,7 +31,7 @@ const projects: Project[] = [
       "webhooks",
     ],
     value:
-      "Reduces manual lead triage and helps sales teams handle new opportunities faster.",
+      "Helps teams reduce manual lead triage and respond to new opportunities faster.",
     links: [
       {
         href: "https://github.com/Dilanpol/ai-lead-management-system",
@@ -48,8 +45,6 @@ const projects: Project[] = [
     title: "Agency Client Intake Automation Demo",
     description:
       "A demo workflow for agencies that turns new client requests into structured lead data, team notifications and draft replies.",
-    automates:
-      "Client intake, validation, lead analysis, Supabase storage, Telegram notifications and draft replies.",
     stack: [
       "Next.js",
       "TypeScript",
@@ -58,8 +53,7 @@ const projects: Project[] = [
       "Vercel",
       "API routes",
     ],
-    value:
-      "Helps agencies respond faster and reduce manual lead handling.",
+    value: "Helps agencies respond faster and reduce manual lead handling.",
     links: [
       {
         href: "https://agency-client-intake-automation-dem.vercel.app",
@@ -77,9 +71,7 @@ const projects: Project[] = [
   {
     title: "Telegram Payment & Access Bot",
     description:
-      "Telegram bot that automates user onboarding, payment flow, access confirmation and private group invite delivery for communities, courses or digital products.",
-    automates:
-      "Payment checks, onboarding, access confirmation, user status updates, and invite delivery.",
+      "Telegram bot that automates user onboarding, payment checks, access confirmation and private group invite delivery.",
     stack: [
       "Python",
       "Aiogram",
@@ -119,15 +111,7 @@ export default function ProjectsSection() {
               title={project.title}
             >
               <div className="flex flex-1 flex-col">
-                <dl className="space-y-3.5">
-                  <div className="min-w-0 border-l-2 border-teal-200 pl-3">
-                    <dt className="text-xs font-semibold uppercase text-slate-500">
-                      Automates
-                    </dt>
-                    <dd className="mt-1 leading-6 text-slate-600">
-                      {project.automates}
-                    </dd>
-                  </div>
+                <dl className="space-y-4">
                   <div className="min-w-0">
                     <dt className="text-xs font-semibold uppercase text-slate-500">
                       Tech stack
@@ -152,7 +136,7 @@ export default function ProjectsSection() {
                     </dd>
                   </div>
                 </dl>
-                <div className="mt-5 flex flex-wrap gap-2 md:mt-auto">
+                <div className="mt-6 flex flex-wrap gap-2 md:mt-auto">
                   {project.links.map((link) => (
                     <ButtonLink
                       href={link.href}
