@@ -1,13 +1,85 @@
+import ButtonLink from "./ButtonLink";
 import Card from "./Card";
 import SectionHeading from "./SectionHeading";
 
-const projects = [
+type ProjectLink = {
+  href: string;
+  label: string;
+  variant: "primary" | "secondary";
+};
+
+type Project = {
+  title: string;
+  description: string;
+  automates: string;
+  stack: string[];
+  value: string;
+  links: ProjectLink[];
+  featured: boolean;
+};
+
+const projects: Project[] = [
+  {
+    title: "Agency Client Intake Automation Demo",
+    description:
+      "A production-like demo for agencies that automates client request intake: form validation, AI-style analysis, Supabase lead storage, Telegram team notifications and draft reply generation.",
+    automates:
+      "Client intake, validation, service type, priority and lead quality detection, lead storage, team notifications, and draft replies.",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "Telegram Bot API",
+      "Vercel",
+      "API routes",
+    ],
+    value:
+      "Helps agencies capture requests, notify teams, and prepare replies without manual copy-paste.",
+    links: [
+      {
+        href: "https://agency-client-intake-automation-dem.vercel.app",
+        label: "Live demo",
+        variant: "primary",
+      },
+      {
+        href: "https://github.com/Dilanpol/agency-client-intake-automation-demo",
+        label: "GitHub",
+        variant: "secondary",
+      },
+    ],
+    featured: true,
+  },
+  {
+    title: "AI Lead Management & Qualification System",
+    description:
+      "AI-powered lead management system that analyzes incoming leads, classifies priority and business category, creates AI summaries, and stores structured lead data in Supabase.",
+    automates:
+      "Lead triage, priority scoring, categorization, summaries, and structured storage.",
+    stack: [
+      "Node.js",
+      "n8n",
+      "Google Gemini",
+      "Supabase",
+      "REST APIs",
+      "webhooks",
+    ],
+    value:
+      "Reduces manual lead triage and helps sales teams handle new opportunities faster.",
+    links: [
+      {
+        href: "https://github.com/Dilanpol/ai-lead-management-system",
+        label: "GitHub",
+        variant: "secondary",
+      },
+    ],
+    featured: false,
+  },
   {
     title: "Telegram Payment & Access Bot",
     description:
-      "Automates payment confirmation and access delivery for private communities or digital products.",
+      "Telegram bot that automates user onboarding, payment flow, access confirmation and private group invite delivery for communities, courses or digital products.",
     automates:
-      "Payment checks, access approval, user status updates, and Telegram delivery flows.",
+      "Payment checks, onboarding, access confirmation, user status updates, and invite delivery.",
     stack: [
       "Python",
       "Aiogram",
@@ -17,38 +89,13 @@ const projects = [
     ],
     value:
       "Reduces manual payment verification and access management work.",
-    href: "https://github.com/Dilanpol/telegram-payment-access-bot",
-    featured: false,
-  },
-  {
-    title: "AI Lead Management System",
-    description:
-      "Analyzes incoming leads, classifies priority and category, creates AI summaries, and stores structured data in Supabase.",
-    automates:
-      "Lead triage, priority scoring, categorization, summaries, and structured storage.",
-    stack: [
-      "Node.js",
-      "n8n",
-      "Google Gemini AI",
-      "Supabase",
-      "webhooks",
-      "backend/API integration",
+    links: [
+      {
+        href: "https://github.com/Dilanpol/telegram-payment-access-bot",
+        label: "GitHub",
+        variant: "secondary",
+      },
     ],
-    value:
-      "Reduces manual lead triage and helps sales teams handle new opportunities faster.",
-    href: "https://github.com/Dilanpol/ai-lead-management-system",
-    featured: true,
-  },
-  {
-    title: "AI Resume Analyzer",
-    description:
-      "Compares resumes with job descriptions, finds gaps, suggests improvements, and generates cover letters.",
-    automates:
-      "Resume review, job matching, improvement suggestions, and cover letter generation.",
-    stack: ["JavaScript", "Node.js", "REST APIs", "AI integrations", "PDF export"],
-    value:
-      "Helps users review applications faster and improve job-specific materials.",
-    href: "https://github.com/Dilanpol/ai-resume-analyzer",
     featured: false,
   },
 ];
@@ -68,7 +115,6 @@ export default function ProjectsSection() {
               accent={project.featured}
               badge={project.featured ? "Most relevant for agencies" : undefined}
               description={project.description}
-              href={project.href}
               key={project.title}
               title={project.title}
             >
@@ -106,9 +152,17 @@ export default function ProjectsSection() {
                     </dd>
                   </div>
                 </dl>
-                <span className="mt-5 inline-flex min-h-11 w-full items-center justify-center rounded-md border border-slate-300 bg-white px-3 py-2 font-semibold text-slate-950 shadow-sm shadow-slate-950/5 group-hover:border-teal-300 sm:w-fit md:mt-auto">
-                  View repository
-                </span>
+                <div className="mt-5 flex flex-wrap gap-2 md:mt-auto">
+                  {project.links.map((link) => (
+                    <ButtonLink
+                      href={link.href}
+                      key={link.href}
+                      variant={link.variant}
+                    >
+                      {link.label}
+                    </ButtonLink>
+                  ))}
+                </div>
               </div>
             </Card>
           ))}
