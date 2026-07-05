@@ -20,36 +20,6 @@ type Project = {
 
 const projects: Project[] = [
   {
-    title: "Agency Client Intake Automation Demo",
-    description:
-      "A production-like demo for agencies that automates client request intake: form validation, AI-style analysis, Supabase lead storage, Telegram team notifications and draft reply generation.",
-    automates:
-      "Client intake, validation, service type, priority and lead quality detection, lead storage, team notifications, and draft replies.",
-    stack: [
-      "Next.js",
-      "TypeScript",
-      "Supabase",
-      "Telegram Bot API",
-      "Vercel",
-      "API routes",
-    ],
-    value:
-      "Helps agencies capture requests, notify teams, and prepare replies without manual copy-paste.",
-    links: [
-      {
-        href: "https://agency-client-intake-automation-dem.vercel.app",
-        label: "Live demo",
-        variant: "primary",
-      },
-      {
-        href: "https://github.com/Dilanpol/agency-client-intake-automation-demo",
-        label: "GitHub",
-        variant: "secondary",
-      },
-    ],
-    featured: true,
-  },
-  {
     title: "AI Lead Management & Qualification System",
     description:
       "AI-powered lead management system that analyzes incoming leads, classifies priority and business category, creates AI summaries, and stores structured lead data in Supabase.",
@@ -73,6 +43,36 @@ const projects: Project[] = [
       },
     ],
     featured: false,
+  },
+  {
+    title: "Agency Client Intake Automation Demo",
+    description:
+      "A demo workflow for agencies that turns new client requests into structured lead data, team notifications and draft replies.",
+    automates:
+      "Client intake, validation, lead analysis, Supabase storage, Telegram notifications and draft replies.",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "Telegram Bot API",
+      "Vercel",
+      "API routes",
+    ],
+    value:
+      "Helps agencies respond faster and reduce manual lead handling.",
+    links: [
+      {
+        href: "https://agency-client-intake-automation-dem.vercel.app",
+        label: "Live demo",
+        variant: "primary",
+      },
+      {
+        href: "https://github.com/Dilanpol/agency-client-intake-automation-demo",
+        label: "GitHub",
+        variant: "secondary",
+      },
+    ],
+    featured: true,
   },
   {
     title: "Telegram Payment & Access Bot",
