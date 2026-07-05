@@ -95,28 +95,31 @@ const projects: Project[] = [
 export default function ProjectsSection() {
   return (
     <section id="projects">
-      <div className="mx-auto w-full max-w-6xl px-4 py-14 sm:px-8 sm:py-20 lg:px-12">
+      <div className="mx-auto w-full max-w-6xl px-4 pb-20 pt-14 sm:px-8 sm:pb-28 sm:pt-20 lg:px-12 lg:pb-32 lg:pt-24">
         <SectionHeading
           eyebrow="Featured Projects"
           title="Selected automation projects"
           description="A few practical projects that show how I build systems around real workflows, not just AI demos."
         />
-        <div className="mt-6 grid items-stretch gap-4 sm:mt-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid items-stretch gap-5 sm:mt-10 sm:gap-6 md:grid-cols-2 lg:mt-12 lg:grid-cols-3 lg:gap-8">
           {projects.map((project) => (
             <Card
               accent={project.featured}
               badge={project.featured ? "Most relevant for agencies" : undefined}
+              className="lg:min-h-[34rem]"
               description={project.description}
               key={project.title}
+              padding="spacious"
+              spacing="spacious"
               title={project.title}
             >
               <div className="flex flex-1 flex-col">
-                <dl className="space-y-4">
+                <dl className="space-y-5">
                   <div className="min-w-0">
                     <dt className="text-xs font-semibold uppercase text-slate-500">
                       Tech stack
                     </dt>
-                    <dd className="mt-2 flex flex-wrap gap-1.5">
+                    <dd className="mt-3 flex flex-wrap gap-2">
                       {project.stack.map((tool) => (
                         <span
                           className="max-w-full break-words rounded-md border border-slate-200 bg-slate-50/80 px-2 py-1 text-xs font-medium text-slate-700"
@@ -127,7 +130,7 @@ export default function ProjectsSection() {
                       ))}
                     </dd>
                   </div>
-                  <div className="min-w-0 rounded-md bg-teal-50/65 px-3 py-2.5 ring-1 ring-teal-100">
+                  <div className="min-w-0 rounded-md bg-teal-50/65 px-3.5 py-3 ring-1 ring-teal-100">
                     <dt className="text-xs font-semibold uppercase text-teal-700">
                       Business value
                     </dt>
@@ -136,7 +139,7 @@ export default function ProjectsSection() {
                     </dd>
                   </div>
                 </dl>
-                <div className="mt-6 flex flex-wrap gap-2 md:mt-auto">
+                <div className="mt-7 flex flex-wrap gap-2 md:mt-auto md:pt-7">
                   {project.links.map((link) => (
                     <ButtonLink
                       href={link.href}
