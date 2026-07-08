@@ -4,26 +4,26 @@ const steps = [
   {
     title: "Map the workflow",
     description:
-      "Understand the current process, inputs, tools, and where work gets stuck.",
+      "Understand inputs, outputs, tools, people, data, and where work gets stuck.",
   },
   {
     title: "Find repetitive steps",
     description:
-      "Identify manual actions that happen often and follow predictable rules.",
+      "Identify repeated actions, manual handoffs, copy-paste work, and fragile processes.",
   },
   {
-    title: "Build a simple automation",
-    description: "Create the smallest useful system first instead of overbuilding.",
+    title: "Build a small reliable system",
+    description: "Create the simplest useful automation or integration first.",
   },
   {
     title: "Test with real data",
     description:
-      "Check edge cases, broken inputs, and how the automation behaves in practice.",
+      "Check edge cases, broken inputs, permissions, and how the system behaves in practice.",
   },
   {
     title: "Improve after feedback",
     description:
-      "Refine the flow after seeing how it works in a real workflow.",
+      "Refine the workflow after seeing how it works in real usage.",
   },
 ];
 
@@ -34,7 +34,7 @@ export default function ProcessSection() {
         <SectionHeading
           eyebrow="How I Work"
           title="I start with the workflow, not the buzzword"
-          description="Before building anything, I look at how the work actually moves between people, tools, and decisions."
+          description="Before building anything, I look at how the process actually moves between people, tools, data, and decisions."
         />
         <ol className="mt-6 grid items-stretch gap-4 sm:mt-8 sm:grid-cols-2 lg:grid-cols-6">
           {steps.map((step, index) => (

@@ -29,7 +29,7 @@ export default function TechStackSection() {
       <div className="mx-auto w-full max-w-6xl px-4 py-14 sm:px-8 sm:py-20 lg:px-12">
         <SectionHeading
           eyebrow="Tech Stack"
-          title="Tools I use to build automation systems"
+          title="Tools I use to build automations, integrations and internal tools"
           description="I use practical tools for workflows, bots, AI integrations, backend logic, and deployment."
         />
         <div className="mt-6 grid items-stretch gap-4 sm:mt-8 sm:grid-cols-2 lg:grid-cols-5">

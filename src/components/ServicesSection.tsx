@@ -3,29 +3,29 @@ import SectionHeading from "./SectionHeading";
 
 const services = [
   {
-    title: "Lead management systems",
+    title: "Workflow automation",
     description:
-      "Capture, qualify, summarize, and route incoming leads so sales teams can respond faster.",
+      "Connect tools with n8n, APIs, webhooks, and backend logic to reduce manual work.",
+  },
+  {
+    title: "API integrations",
+    description:
+      "Connect CRMs, databases, forms, payment tools, AI services, and messaging platforms.",
   },
   {
     title: "Telegram bots",
     description:
-      "Automate payments, access delivery, alerts, and simple customer interactions inside Telegram.",
+      "Build bots for payments, access delivery, alerts, lead handling, and customer workflows.",
   },
   {
-    title: "AI assistants",
+    title: "AI-assisted workflows",
     description:
-      "AI assistants for customer questions, internal knowledge, document review, and repetitive support workflows.",
+      "Use AI for summaries, classification, draft replies, lead scoring, and repetitive information processing.",
   },
   {
-    title: "Workflow automation",
+    title: "Internal tools",
     description:
-      "Connect tools with n8n, APIs, webhooks, and backend logic to reduce copy-paste work.",
-  },
-  {
-    title: "Custom internal tools",
-    description:
-      "Create lightweight dashboards, scripts, and admin tools for workflows that do not fit off-the-shelf software.",
+      "Create lightweight dashboards, forms, admin tools, and backend utilities for operational tasks.",
   },
 ];
 
@@ -35,8 +35,8 @@ export default function ServicesSection() {
       <div className="mx-auto w-full max-w-6xl px-4 py-14 sm:px-8 sm:py-20 lg:px-12">
         <SectionHeading
           eyebrow="What I Build"
-          title="Automation systems for real business workflows"
-          description="I focus on small, useful systems that connect tools, handle repetitive tasks, and make daily operations easier to manage."
+          title="Automation, integrations and internal tools"
+          description="I focus on practical systems that connect tools, automate repetitive tasks, and support real operational workflows."
         />
         <div className="mt-6 grid items-stretch gap-4 sm:mt-8 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((service, index) => (

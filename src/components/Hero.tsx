@@ -2,13 +2,20 @@ import ButtonLink from "./ButtonLink";
 
 const linkedInUrl = "https://www.linkedin.com/in/danila-barkar-6a4920362";
 const workflowItems = [
-  "Capture incoming leads or requests",
-  "Process with AI and workflow rules",
-  "Route to the right person or tool",
-  "Respond or notify automatically",
+  "Capture requests, leads, payments or workflow events",
+  "Process data with APIs, AI or workflow rules",
+  "Store, route or notify the right person/tool",
+  "Automate the next step or prepare a response",
 ];
 
-const toolItems = ["n8n", "OpenAI", "Claude", "Supabase", "Telegram Bot API"];
+const toolItems = [
+  "n8n",
+  "OpenAI",
+  "Claude",
+  "Supabase",
+  "Telegram Bot API",
+  "APIs / Webhooks",
+];
 
 export default function Hero() {
   return (
@@ -21,12 +28,12 @@ export default function Hero() {
           </div>
           <div className="mt-5 max-w-3xl">
             <h1 className="text-4xl font-semibold leading-tight text-slate-950 sm:text-5xl xl:text-6xl">
-              AI Automation Developer for agencies and small businesses
+              Automation &amp; Integration Developer
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-7 text-slate-600 sm:mt-6 sm:text-lg sm:leading-8">
-              I build practical automation systems that reduce manual work,
-              improve lead handling, and connect the tools your team already
-              uses.
+              I build practical automation systems, API integrations, Telegram
+              bots, AI-assisted workflows, and internal tools for teams that
+              need reliable operational workflows.
             </p>
           </div>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">

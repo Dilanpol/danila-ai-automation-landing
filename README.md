@@ -1,10 +1,10 @@
 # Danila AI Automation Landing
 
-Personal one-page landing page for AI automation services.
+Personal one-page portfolio and services landing page for automation and integration work.
 
 ## About
 
-This website presents my work as an AI Automation Developer focused on practical automation systems for agencies and small businesses.
+This website presents my work as an Automation & Integration Developer focused on workflow automation, API integrations, Telegram bots, AI-assisted workflows, and internal tools.
 
 ## Stack
 

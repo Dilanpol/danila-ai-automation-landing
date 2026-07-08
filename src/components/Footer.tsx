@@ -19,7 +19,9 @@ export default function Footer() {
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-4 px-4 py-8 text-sm sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-12">
         <div>
           <p className="font-semibold text-slate-950">Danila Barkar</p>
-          <p className="mt-1 text-slate-500">AI Automation Developer</p>
+          <p className="mt-1 text-slate-500">
+            Automation &amp; Integration Developer
+          </p>
         </div>
         <nav aria-label="Footer navigation">
           <ul className="flex flex-wrap gap-x-5 gap-y-1 text-slate-600">

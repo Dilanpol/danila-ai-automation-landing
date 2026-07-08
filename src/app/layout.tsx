@@ -14,19 +14,21 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://danila-barkar-ai-automation.vercel.app"),
-  title: "Danila Barkar - AI Automation Developer",
+  title: "Danila Barkar - Automation & Integration Developer",
   description:
-    "I build AI automation systems, n8n workflows, Telegram bots and custom tools for agencies and small businesses.",
+    "Automation & Integration Developer building workflow automation, API integrations, Telegram bots, AI-assisted workflows and internal tools.",
   keywords: [
-    "AI automation developer",
+    "Automation integration developer",
+    "API integrations",
+    "workflow automation",
     "n8n automation",
     "Telegram bots",
-    "workflow automation",
-    "AI assistants",
+    "AI-assisted workflows",
+    "internal tools",
     "Supabase automation",
-    "business automation",
-    "agencies automation",
-    "small business automation",
+    "backend integrations",
+    "technical portfolio",
+    "remote contract developer",
     "Danila Barkar",
   ],
   authors: [{ name: "Danila Barkar" }],
@@ -35,18 +37,18 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Danila Barkar - AI Automation Developer",
+    title: "Danila Barkar - Automation & Integration Developer",
     description:
-      "I build AI automation systems, n8n workflows, Telegram bots and custom tools for agencies and small businesses.",
+      "Automation & Integration Developer building workflow automation, API integrations, Telegram bots, AI-assisted workflows and internal tools.",
     type: "website",
     siteName: "Danila Barkar",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Danila Barkar - AI Automation Developer",
+    title: "Danila Barkar - Automation & Integration Developer",
     description:
-      "I build AI automation systems, n8n workflows, Telegram bots and custom tools for agencies and small businesses.",
+      "Automation & Integration Developer building workflow automation, API integrations, Telegram bots, AI-assisted workflows and internal tools.",
   },
 };
 

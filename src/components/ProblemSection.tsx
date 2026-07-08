@@ -2,12 +2,12 @@ import SectionHeading from "./SectionHeading";
 
 export default function ProblemSection() {
   const pains = [
-    "Leads are handled manually",
-    "CRM updates get forgotten",
-    "Client messages are repeated again and again",
-    "Team notifications are scattered across tools",
-    "Reports take too much time",
-    "Routine admin takes time from actual client work",
+    "Leads or requests are handled manually",
+    "CRM or database updates get forgotten",
+    "Payments, access or notifications need manual work",
+    "Data moves between tools by copy-paste",
+    "Reports or summaries take too much time",
+    "Internal workflows depend on scattered tools",
   ];
 
   return (
@@ -15,8 +15,8 @@ export default function ProblemSection() {
       <div className="mx-auto w-full max-w-6xl px-4 py-14 sm:px-8 sm:py-20 lg:px-12">
         <SectionHeading
           eyebrow="Problem"
-          title="Most businesses do not need a giant AI agent"
-          description="They need fewer manual steps, cleaner handoffs, and tools that stop wasting team time."
+          title="Where automation and integrations help"
+          description="Many teams do not need a huge AI system. They need reliable workflows, cleaner handoffs, connected tools, and fewer repetitive manual steps."
         />
         <div className="mt-8 h-px w-20 bg-gradient-to-r from-teal-500 to-transparent" />
         <ul className="mt-6 grid gap-3 sm:mt-8 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
@@ -37,8 +37,8 @@ export default function ProblemSection() {
             Working principle
           </p>
           <p className="mt-2 leading-7 text-slate-700">
-            The goal is simple: remove repetitive steps before they turn into
-            bottlenecks.
+            Build the smallest reliable system that removes repetitive work and
+            can be improved after real usage.
           </p>
         </div>
       </div>

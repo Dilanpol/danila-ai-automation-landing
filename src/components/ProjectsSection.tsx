@@ -21,7 +21,7 @@ const projects: Project[] = [
   {
     title: "AI Lead Management & Qualification System",
     description:
-      "AI-powered lead workflow that analyzes incoming leads, classifies priority and category, creates summaries, and stores structured lead data.",
+      "AI-powered lead workflow that analyzes incoming leads, classifies priority and business category, creates summaries, and stores structured results.",
     stack: [
       "Node.js",
       "n8n",
@@ -44,7 +44,7 @@ const projects: Project[] = [
   {
     title: "Agency Client Intake Automation Demo",
     description:
-      "A demo workflow for agencies that turns new client requests into structured lead data, team notifications and draft replies.",
+      "Production-like intake system that captures client requests, validates form data, generates AI-style lead analysis, stores structured leads in Supabase, sends Telegram notifications, and prepares draft replies.",
     stack: [
       "Next.js",
       "TypeScript",
@@ -71,7 +71,7 @@ const projects: Project[] = [
   {
     title: "Telegram Payment & Access Bot",
     description:
-      "Telegram bot that automates user onboarding, payment checks, access confirmation and private group invite delivery.",
+      "Telegram bot that automates user onboarding, payment confirmation, private group access, and basic access management.",
     stack: [
       "Python",
       "Aiogram",
@@ -98,7 +98,7 @@ export default function ProjectsSection() {
       <div className="mx-auto w-full max-w-6xl px-4 pb-20 pt-14 sm:px-8 sm:pb-28 sm:pt-20 lg:px-12 lg:pb-32 lg:pt-24">
         <SectionHeading
           eyebrow="Featured Projects"
-          title="Selected automation projects"
+          title="Selected technical projects"
           description="A few practical projects that show how I build systems around real workflows, not just AI demos."
         />
         <div className="mt-8 grid items-stretch gap-5 sm:mt-10 sm:gap-6 md:grid-cols-2 lg:mt-12 lg:grid-cols-3 lg:gap-8">
@@ -132,7 +132,7 @@ export default function ProjectsSection() {
                   </div>
                   <div className="min-w-0 rounded-md bg-teal-50/65 px-3.5 py-3 ring-1 ring-teal-100">
                     <dt className="text-xs font-semibold uppercase text-teal-700">
-                      Business value
+                      System value
                     </dt>
                     <dd className="mt-1 leading-6 text-slate-700">
                       {project.value}

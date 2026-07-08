@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Danila Barkar - AI Automation Developer";
+export const alt = "Danila Barkar - Automation & Integration Developer";
 export const size = {
   width: 1200,
   height: 630,
@@ -88,7 +88,7 @@ export default function Image() {
                 background: "#14b8a6",
               }}
             />
-            AI Automation Developer
+            Automation & Integration Developer
           </div>
 
           <div style={{ display: "flex", flexDirection: "column" }}>
@@ -114,7 +114,7 @@ export default function Image() {
                 lineHeight: 1.24,
               }}
             >
-              Practical automation systems for agencies and small businesses
+              Workflow automation, API integrations and internal tools
             </div>
           </div>
 
@@ -131,10 +131,10 @@ export default function Image() {
               fontWeight: 600,
             }}
           >
-            <span>n8n workflows</span>
+            <span>Workflow automation</span>
+            <span>API integrations</span>
             <span>Telegram bots</span>
-            <span>AI assistants</span>
-            <span>Custom tools</span>
+            <span>Internal tools</span>
           </div>
         </div>
       </div>
